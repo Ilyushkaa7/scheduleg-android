@@ -1,0 +1,10 @@
+# Local duplicate screenshots with old names
+screenshots/One.jpg
+screenshots/Two.jpg
+screenshots/Three.jpg
+screenshots/Four.jpg
+
+# Windows metadata
+Thumbs.db
+Desktop.ini
+
